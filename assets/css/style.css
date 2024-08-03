@@ -31,9 +31,10 @@ body {
 }
 
 /* Header Style start form Laptop Up */
-header.header-main {
+header.header-main,
+header.header {
     transition: .4s;
-    background-color: transparent;
+    background-color: var(--bg-light);
     position: absolute;
     z-index: 99;
 }
@@ -61,12 +62,12 @@ header.header-main .navbar .navbar-nav .nav-item .nav-link.dropdown-icon {
 }
 
 header.header-main .navbar .navbar-nav .nav-item .dropdown-icon::before {
-    content: ' 'url(../image/icon/down-arrow-black.png);
+    content: ' ' url(../image/icon/down-arrow-black.png);
     opacity: 1;
 }
 
 header.header-main .navbar .navbar-nav .nav-item .dropdown-icon::after {
-    content: ' 'url(../image/icon/down-arrow-color.png);
+    content: ' ' url(../image/icon/down-arrow-color.png);
     opacity: 0;
 }
 
@@ -112,12 +113,12 @@ header.header-main .navbar .nav-item .dropdown-menu .dropdown-item {
 }
 
 header.header-main .navbar .nav-item .dropdown-menu .sub-dropdown-icon::before {
-    content: ' 'url(../image/icon/right-arrow-black.png);
+    content: ' ' url(../image/icon/right-arrow-black.png);
     opacity: 1;
 }
 
 header.header-main .navbar .nav-item .dropdown-menu .sub-dropdown-icon::after {
-    content: ' 'url(../image/icon/right-arrow-color.png);
+    content: ' ' url(../image/icon/right-arrow-color.png);
     opacity: 0;
 }
 
@@ -239,8 +240,353 @@ main {
 
 /* End All Main Style */
 
-/* Online Course Style */
-main.main-online{
+/*======================== Start landing style  ==============*/
+.header .navbar .navbar-brand .image {
+    width: auto;
+    height: 40px;
+}
+
+/* ----------------hero-landing-page-------------------------- */
+.main-landing .hero {
+    max-width: 100%;
+}
+
+.main-landing .hero .swiper {
+    height: 100vh;
+    padding: 0;
+    margin: 0;
+}
+
+/* --------------------- landing-hero-img-------- */
+.main-landing .hero .swiper .swiper-slide .hero-image {
+    height: 100%;
+}
+
+/*---------------- hero-content------------ */
+.main-landing .hero .swiper .hero-content {
+    margin: 18% 20px;
+}
+
+.main-landing .hero .swiper .hero-content p {
+    max-width: 1000px;
+}
+
+.main-landing .hero .swiper .hero-content .logo-black .image {
+    width: 300px;
+}
+
+.main-landing .hero .swiper .overlay {
+    background: rgb(2, 0, 36);
+    background: linear-gradient(74deg, rgb(0, 0, 0) 0%, rgba(17, 17, 17, 0.832) 40%, rgba(41, 41, 41, 0.525) 49%, rgba(254, 255, 255, 0.086) 100%);
+    height: 100%;
+}
+
+/* -----------------course-section--------------- */
+.form-control:focus {
+    box-shadow: none;
+}
+
+.main-landing .course-section .row .col-lg-12 {
+    position: relative;
+
+}
+
+.main-landing .course-section .row .col-lg-12 .card {
+    border: 1px solid rgba(6, 8, 57, 0.251);
+    border-radius: 5px;
+    padding: 5px;
+    margin-top: 30px;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+}
+
+.main-landing .course-section .swiper-slide {
+    background-color: var(--bg-light) !important;
+}
+
+.main-landing .course-section .row .col-lg-12 .card .card-body .content .detail {
+    text-align: justify;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    margin: 10px 0;
+    overflow: hidden;
+}
+
+.main-landing .course-section .row .col-lg-12 .card .card-body .content .comment .text {
+    background-color: #5a46ed;
+    width: 110px;
+    border-radius: 10px;
+    padding: 5px;
+    color: var(--text-light);
+}
+
+a {
+    text-decoration: none;
+    color: var(--text-dark);
+}
+
+/*-----------course-swiper in landing pag----------- */
+.main-landing .course-section .swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.main-landing .course-section .swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-landing .course-section .swiper-slide .card {
+    height: 350px;
+    width: 300px;
+    border: 1px solid rgba(0, 0, 0, 0);
+    box-shadow: rgba(0, 0, 0, 0.09) 0px 3px 12px;
+}
+
+.main-landing .course-section .swiper-slide .card .image {
+    width: 100%;
+    height: 160px;
+}
+
+/*-------------- section-detail---------------- */
+.main-landing .section-detail {
+    background-color: #f3f4f4;
+    margin: 100px 0px;
+    min-height: 400px;
+}
+
+.main-landing .section-detail .row .block-image .image {
+    height: 500px;
+    max-width: 500px;
+    object-fit: cover;
+    margin: -8% 0;
+}
+
+.main-landing .section-detail .row .block-content {
+    margin-top: 20%;
+}
+
+/* -------------- section-partner------------------- */
+.main-landing .section-partner {
+    background-color: #f3f4f4;
+    max-height: 500px;
+    padding: 20px 0px 80px 0px;
+}
+
+.main-landing .section-partner .partner .partner-logo {
+    max-width: 160px;
+    max-height: 160px;
+    margin: 30px 40px 0 0;
+    overflow: hidden;
+    background-color: white;
+    display: flex;
+    align-self: center;
+    justify-content: center;
+}
+
+.main-landing .section-partner .partner .partner-logo .image {
+    width: 120px;
+    height: 150px;
+    margin-top: 5%;
+    object-fit: contain;
+}
+
+.main-landing .section-partner .partner .partner-logo-width {
+    width: auto;
+    height: 150px;
+    display: flex;
+    align-self: center;
+    justify-content: center;
+    margin: 30px 40px 0 0;
+    overflow: hidden;
+}
+
+.main-landing .carousel-control-next {
+    width: 10px !important;
+}
+
+.main-landing .carousel-control-prev {
+    width: 10px !important;
+}
+
+/* --------------- section-binifit----------------- */
+.main-landing .section-binifit {
+    margin: 50px 0;
+}
+
+.main-landing .section-binifit .row .card {
+    border-radius: 25% 0;
+    padding: 30px 25px 25px;
+    margin-top: 30px;
+    border: 1px solid rgba(0, 0, 0, 0.056);
+    box-shadow: rgba(0, 0, 0, 0.09) 0px 3px 12px;
+}
+
+.main-landing .section-binifit .row .card .benefit-icon i {
+    padding: 15px;
+    border-radius: 100%;
+    border: 1px solid var(--main-color);
+    font-size: 16px;
+    transition: 0.6s all linear;
+}
+
+.main-landing .section-binifit .row .card .benefit-icon i:hover {
+    background-color: blue;
+    color: white;
+}
+
+/* --------------- section-useful------------------- */
+.main-landing .section-useful {
+    margin: 50px 0px;
+    min-height: 400px;
+    background-image: url(../image/img/landing-page-img/teacher\ is\ teaching\ students.jpg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.main-landing .section-useful .image-useful {
+    background-color: rgba(0, 0, 0, 0.5);
+    min-height: 400px;
+}
+
+.main-landing .section-useful .section-title {
+    margin-top: 30px;
+}
+
+.main-landing .section-useful .row .card {
+    margin: 30px 0;
+    max-height: 300px;
+    background-color: var(--bg-light);
+    padding: 10px;
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+
+
+}
+
+.main-landing .section-useful .row .card .head .icon i {
+    padding: 18px;
+    border-radius: 100%;
+    border: 1px solid var(--main-color);
+    font-size: 16px;
+    transition: 0.6s all linear;
+}
+
+.main-landing .section-useful .row .card .head .icon i:hover {
+    background-color: var(--main-color);
+    color: white;
+}
+
+/* -------------------section-event ----------------------------*/
+.section-event .row .col-xl-4 .row .col-xl-12 .item {
+    width: 100%;
+    transition: 0.6s all linear;
+    overflow: hidden;
+
+}
+.section-event .row .col-xl-4 .row .col-xl-12 .item .image{
+    width: 100%;
+    transition: 0.6s all linear;
+    
+}
+.section-event .row .col-xl-4 .row .col-xl-12 .item .image:hover{
+    transform: scale(1.1);
+    
+}
+.section-event .row .col-xl-8 .row .col-xl-6 .services-tem {
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    
+}
+
+.section-event .row .col-xl-8 .row .col-xl-6 .services-tem .image {
+    width: 100%;
+
+}
+
+.section-event .row .col-xl-8 .row .col-xl-6 .services-tem .date {
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.9) 60%, black 100%);
+}
+.section-event .row .col-xl-8 .row .col-xl-6 .services-tem .date  p{
+    height: 400px;
+    margin-top: 360px;
+}
+
+.section-event .row .col-xl-8 .row .col-xl-6 .services-tem .descript {
+    transition: 0.6s;
+    width: 100%;
+    opacity: 0;
+    margin-top: 80%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.section-event .row .col-xl-8 .row .col-xl-6 .services-tem:hover .descript {
+    margin-top: 0%;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.7) 60%, black 100%);
+    opacity: 1;
+}
+.section-event .row .col-xl-8 .row .col-xl-6 .services-tem:hover .descript .content{
+    margin-top: 240px;
+}
+/* ------------- section-contact---------------------- */
+.main-landing .secion-contact {
+    min-height: 500px;
+    /* margin-bottom: 50px; */
+}
+
+.main-landing .secion-contact .form-floating textarea {
+    height: 120px;
+}
+
+/* ================= student project ==================== */
+.main-stu-pro .hero {
+    height: 400px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    object-fit: cover;
+    background-attachment: fixed;
+    background-image: url(/assets/image/img/landing-page-img/hero_stu_hero1.jpg);
+}
+
+.main-stu-pro .hero .hero-contant {
+    padding-top: 100px;
+    background-color: rgba(0, 0, 0, 0.664);
+    min-height: 400px;
+}
+
+.main-stu-pro .hero .hero-contant .image {
+    width: 120px;
+}
+
+.main-stu-pro .section-stu-pro {
+    margin-top: -10%;
+    min-height: 120vh;
+}
+
+.main-stu-pro .section_stu_pro .row .card {
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.main-stu-pro .section-stu-pro .row .card .detail a:link {
+    color: var(--text-dark);
+}
+
+.main-stu-pro .section-stu-pro .row .card .detail a:active {
+    color: red;
+}
+
+.main-stu-pro .section-stu-pro .row .card .image {
+    width: 100px;
+}
+
+/*---------- Online Course Style -----------*/
+main.main-online {
     padding-block: 100px;
 }
 
@@ -258,79 +604,209 @@ main.main-online .catagory-visited .visited-item::before {
     color: var(--text-dark);
 }
 
-main.main-online .catagory-visited .visited-item{
+main.main-online .catagory-visited .visited-item {
     color: var(--text-dark);
 }
 
-main.main-online .catagory-visited .visited-item:hover{
+main.main-online .catagory-visited .visited-item:hover {
     color: var(--sub-color);
 }
 
-main.main-online .popular-course .card .card-img{
+main.main-online .popular-course .card .card-img {
     height: 180px;
 }
 
-main.main-online .popular-course .card .card-img img{
+main.main-online .popular-course .card .card-img img {
     transition: .5s;
 }
 
-main.main-online .popular-course .card:hover .card-img img{
+main.main-online .popular-course .card:hover .card-img img {
     transform: scale(1.1);
 }
 
-main.main-online .popular-course .card .card-rate{
+main.main-online .popular-course .card .card-rate {
     font-size: 12px;
     color: var(--sub-color);
 }
 
-main.main-online .popular-course .card .card-title{
+main.main-online .popular-course .card .card-title {
     font-size: 19px;
     font-weight: 400;
     line-height: 35px;
     color: var(--text-dark);
 }
 
-main.main-online .popular-course .card .card-body .card-course-item{
+main.main-online .popular-course .card .card-body .card-course-item {
     font-size: 13px;
     font-weight: 400;
     color: var(--text-dark);
 }
 
-main.main-online .popular-course .card .card-footer{
+main.main-online .popular-course .card .card-footer {
     background-color: var(--bg-white);
 }
 
-main.main-online .popular-course .card .card-footer .card-price{
+main.main-online .popular-course .card .card-footer .card-price {
     color: var(--text-dark);
 }
 
-main.main-online .popular-course .card .card-footer .card-icon{
+main.main-online .popular-course .card .card-footer .card-icon {
     width: 22px;
 }
 
-main.main-online .popular-course .card .card-footer .card-icon .image{
+main.main-online .popular-course .card .card-footer .card-icon .image {
     width: 20px;
     object-fit: contain;
 }
 
-main.main-online .popular-course .card .card-footer .card-icon .card-icon-default{
+main.main-online .popular-course .card .card-footer .card-icon .card-icon-default {
     opacity: 1;
     transition: .5s;
 }
 
-main.main-online .popular-course .card .card-footer .card-icon .card-icon-hover{
+main.main-online .popular-course .card .card-footer .card-icon .card-icon-hover {
     opacity: 0;
     transition: .5s;
 }
 
-main.main-online .popular-course .card .card-footer .card-icon:hover .card-icon-default{
+main.main-online .popular-course .card .card-footer .card-icon:hover .card-icon-default {
     opacity: 0;
 }
 
-main.main-online .popular-course .card .card-footer .card-icon:hover .card-icon-hover{
+main.main-online .popular-course .card .card-footer .card-icon:hover .card-icon-hover {
     opacity: 1;
 }
 
+/* ===================Job oppontunities =======================*/
+.job-oppontunit .hero {
+    min-height: 560px;
+   padding-top: 100px;
+   margin: auto;
+}
+
+.job-oppontunit .hero .hero-content {
+    margin-top: 100px;
+}
+
+.job-oppontunit .hero .row .hero-image {
+    max-height: 700px;
+    width: 100%;
+}
+
+.job-oppontunit .section-job-op .row .col-xl-3 .card {
+    width: 100%;
+    height: 420px;
+    box-shadow: rgba(0, 0, 0, 0.09) 0px 3px 12px;
+    overflow: hidden;
+    transition: 0.6s all linear;
+    display: block;
+    align-items: center;
+}
+
+.job-oppontunit .section-job-op .row .col-xl-3 .card:hover {
+    transform: scale(1.01);
+}
+
+.job-oppontunit .section-job-op .row .col-xl-3 .card .card-image {
+    width: 200px;
+    padding: 2px;
+}
+
+.job-oppontunit .section-job-op .row .col-xl-3 .card .card-image .image {
+    height: 160px;
+    background-size: cover;
+    object-fit: cover;
+    margin-left: 50px;
+}
+
+/*============================== main_job_detail========================*/
+.main-job-detail {
+    min-height: 100vh;
+    padding-bottom: 115px;
+}
+
+.main-job-detail .hero .hero-image {
+    width: 100%;
+    height: 300px;
+
+}
+
+.main-job-detail .hero .hero-image .image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+
+.main-job-detail .hero .hero-image .overlay {
+    width: 100%;
+    height: 300px;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 1;
+}
+
+.main-job-detail .section-detail .row .col-xl-9 .card .row .col-md-4 .image {
+    max-width: 300px;
+}
+
+.main-job-detail .section-detail .row .col-xl-3 .card {
+    position: sticky;
+    top: 100px;
+}
+
+.main-job-detail .section-detail .row .col-xl-3 .card .card-image {
+    max-width: 300px;
+    margin-left: 20px;
+}
+
+.main-job-detail .section-more .row .col-xl-3 .card .card-image {
+    max-width: 150px;
+}
+
+.main-job-detail .section-more .row .col-xl-3 .card .card-image .image {
+    width: 100%;
+}
+
+/* ======================= start of contact us ===================*/
+.main-contact .hero {
+    background-image: url(../image/img/contact-img/hero_stu_pro2.jpg);
+    height: 350px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    object-fit: cover;
+}
+
+.main-contact .hero .overay {
+    /* background: rgb(2, 0, 36);
+    background: linear-gradient(74deg, rgb(0, 0, 0) 0%, rgba(17, 17, 17, 0.832) 40%, rgba(41, 41, 41, 0.525) 49%, rgba(254, 255, 255, 0.086) 100%); */
+    background: #000;
+}
+
+.section-contact {
+    height: 600px;
+    margin-top: 5%;
+    z-index: 99;
+   
+}
+
+.section-contact .row .contact-content {
+    border-right: 1px solid rgba(0, 0, 0, 0.433);
+    padding-left: 20px;
+    padding-top: 50px;
+}
+
+.section-map {
+    background-image: url(../image/img/contact-img/World\ Map\ \(2\).svg-contct.svg);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    width: 100%;
+    height: 600px;
+    z-index: -2;
+    margin-top: -10%;
+}
+
+/*=============================== End of contact us ============================== */
 /* Footer Style */
 footer.footer-main {
     background-color: var(--bg-light-secondary);
@@ -339,7 +815,8 @@ footer.footer-main {
 }
 
 footer.footer-main .footer-style {
-    transform: translateY(-100%);
+    background-color: var(--bg-light);
+    transform: translateY(-90%);
 }
 
 footer.footer-main .footer-logo {
@@ -413,8 +890,60 @@ footer.footer-main .border-foot-bottom {
         color: var(--main-color);
     }
 
-    /* End Header Style */
+    /*----------------- landing page -------------- */
+    .main-landing .hero .swiper .hero-content {
+        margin: 60% 20px !important;
+    }
 
+    /* -------------------section-event ----------------------------*/
+    .section-event .row .col-xl-4 .row .col-xl-12 .item {
+        width: 100%;
+        height: 420px;
+    }
+
+    .section-event .row .col-xl-4 .row .col-xl-12 .item .image {
+        width: 100%;
+       
+    }
+
+    .section-event .row .col-xl-8 .row .col-xl-6 .services-tem {
+        width: 100%;
+        height: 420px;
+        overflow: hidden;
+    }
+
+    .section-event .row .col-xl-8 .row .col-xl-6 .services-tem .image {
+        width: 100%;
+
+    }
+    /* End Header Style */
+    /* ================= student project ==================== */
+    .main-stu-pro .section-stu-pro .row .card .detail h3 {
+        font-size: 20px;
+    }
+
+    /* End of student project */
+    /* ------------ job-detail--------------- */
+    .main-job-detail .section-detail .row .col-xl-3 .card {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    /* ------------End of  job-detail--------------- */
+    /* --------------------- job-oppontunities ----------------------- */
+    .job-oppontunit .hero {
+        padding-top: 50px;
+     }
+     
+     .job-oppontunit .hero .hero-content {
+         margin: 50px 0;
+     }
+     
+     .job-oppontunit .hero .row .hero-image {
+         max-height: 600px;
+         width: 100%;
+     }
+     
     /* Footer Style */
     footer.footer-main .footer-logo {
         width: auto;
@@ -422,5 +951,358 @@ footer.footer-main .border-foot-bottom {
     }
 
     /* End Footer Style */
+}
 
+@media (max-width:1024px) {
+
+    .main-landing .hero {
+        max-width: 100%;
+    }
+
+    .main-landing .hero .swiper {
+        height: 100vh;
+        padding: 0;
+        margin: 0;
+    }
+    /* --------------------- landing-hero-img-------- */
+    .main-landing .hero .swiper .swiper-slide .hero-image {
+        height: 100% !important;
+    }
+
+    .main-landing .hero .swiper .hero-content .logo-black .image {
+        width: 250px;
+    }
+
+    .main-landing .hero .swiper .hero-content {
+        margin-top: 100%;
+    }
+
+    .main-landing .section-detail .row .block-content {
+        margin-top: 13%;
+        padding: 20px;
+        background-color: #26262663;
+        margin-right: 13%;
+        border-radius: 10% 0;
+    }
+
+    .main-landing .course-section .row .col-lg-4 .card {
+        width: 400px;
+        display: none;
+    }
+
+    /* ------------ section-partner in landing page----------------  */
+    .main-landing .section-partner .partner .partner-logo {
+        max-width: 180px;
+        height: 160px;
+    }
+
+    .main-landing .section-partner .partner .partner-logo .image {
+        width: 140px;
+        height: 140px;
+        object-fit: cover;
+    }
+
+    /* -------------------section-event in landing page---------------------------- */
+
+    .section-event .row .col-xl-8 .row .col-xl-6 .services-tem {
+        width: 100%;
+        height: 400px;
+        overflow: hidden;
+    }
+
+    .section-event .row .col-xl-8 .row .col-xl-6 .services-tem .image {
+        width: 100%;
+        
+    } 
+
+    /*-------------------- student project page-----------------------*/
+    .main-stu-pro .hero .hero-contant .image {
+        width: 100px;
+    }
+
+    .main-stu-pro .section-stu-pro .row .card .detail {
+        padding-left: 10px;
+    }
+
+    .main-stu-pro .section-stu-pro .row .card .detail h3 {
+        font-size: 20px;
+    }
+
+    .main_stu_pro .section-stu-pro .row .card .image {
+        width: 90px;
+    }
+    /* --------------------- job-oppontunities page----------------------- */
+    .job-oppontunit .hero {
+       padding-top: 50px;
+    }
+    
+    .job-oppontunit .hero .hero-content {
+        margin: 50px 0;
+    }
+    
+    .job-oppontunit .hero .row .hero-image {
+        max-height: 600px;
+        width: 100%;
+    }
+    /* ------------------------------- contact-us page ---------------------*/
+    .section-contact {
+        min-height: 100%;
+        margin-top: 5%;
+        z-index: 99;
+        /* display: none; */
+       
+    }
+    
+    .section-contact .row .contact-content {
+        border-right: 1px solid rgba(0, 0, 0, 0.433);
+        padding-left: 20px;
+        padding-top: 50px;
+    }
+    .section-map {
+        margin-top:0;
+        display: none;
+    }
+
+    
+}
+
+@media (max-width:992px) {
+    .main-landing .hero .swiper .hero-content .logo-black .image {
+        width: 240px;
+    }
+
+    .main-landing .hero .swiper .hero-content {
+        margin-top: 40%;
+    }
+
+    .main-landing .hero .swiper .hero-content .title {
+        font-size: 24px;
+    }
+
+    .main-landing .course-section .row .col-lg-8 .swiper .card {
+        width: 500px;
+    }
+
+    .main-landing .col-md-1 {
+        width: 100% !important;
+    }
+
+    /* ------------ section-partner ----------------  */
+    .main-landing .section-partner .partner .partner-logo {
+        width: 150px;
+        height: 150px;
+    }
+
+    .main-landing .section-partner .partner .partner-logo .image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* ---------------section-detail----------------- */
+    .main-landing .section-detail {
+        background-color: var(--bg-light);
+        margin: 100px 0px;
+    }
+
+    .main-landing .section-detail .row .block-image {
+        position: absolute;
+        padding-right: 11px;
+    }
+
+    .main-landing .section-detail .row .block-content {
+        position: absolute;
+        color: white;
+        margin-top: 10%;
+    }
+    /* -------------------- opportunities---------------------- */
+    .job-oppontunit .section-job-op .row .col-xl-3 .card .card-image .image {
+        margin-left: 70px;
+    }
+    /*------------------- student-project----------------- */
+    .main_stu_pro .hero .hero-contant .image {
+        width: 90px;
+    }
+
+    .main_stu_pro .hero .hero-contant .title {
+        font-size: 24px;
+    }
+
+    .main_stu_pro .hero .hero-contant p {
+        font-size: 20px;
+    }
+
+    .main_stu_pro .section-stu-pro .row .card .image {
+        width: 80px;
+    }
+}
+
+@media (max-width:768px) {
+    .main-landing .hero .swiper .hero-content .logo-black .image {
+        width: 230px;
+    }
+
+    .main-landing .hero .swiper .hero-content .title {
+        font-size: 23px;
+    }
+
+    .main-landing .hero .swiper .hero-content .title-eng {
+        font-size: 20px;
+    }
+
+    .main-landing .hero .swiper .hero-content .detail {
+        font-size: 14px;
+    }
+
+    .main-landing .hero .swiper .hero-content {
+        margin-top: 40%;
+    }
+
+    /* -----------------  section-course-------- */
+    .main-landing .course-section .row .col-12 .content .detail {
+        display: none;
+    }
+
+    /* ------------ section-partner ----------------  */
+    .main-landing .section-partner .section-title .title {
+        font-size: 25px;
+    }
+
+    .main-landing .section-partner .section-title .title .detail {
+        font-size: 13px;
+    }
+
+    .main-landing .section-partner .partner .partner-logo {
+        width: 160px;
+        height: 160px;
+
+    }
+
+    .main-landing .section-partner .partner .partner-logo .image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .section-event .row .col-xl-8 .row .col-xl-6 .services-tem {
+        width: 100%;
+        height: 420px;
+        overflow: hidden;
+    }
+
+    .section-event .row .col-xl-8 .row .col-xl-6 .services-tem .image {
+        width: 100%;
+    }
+
+    /* ----------- student-project------------------- */
+    .main_stu_pro .hero .hero-contant .image {
+        width: 90px;
+    }
+
+    .main_stu_pro .hero .hero-contant .title {
+        font-size: 24px;
+    }
+
+    .main_stu_pro .hero .hero-contant p {
+        font-size: 20px;
+    }
+
+    .main_stu_pro .section-stu-pro .row .card .image {
+        width: 80px;
+    }
+}
+
+@media (max-width:578px) {
+    .header .navbar .navbar-brand .image {
+        width: 100%;
+        height: 30px;
+    }
+
+    .main-landing .hero .swiper .hero-content .logo-black .image {
+        width: 200px !important;
+    }
+
+    .main-landing .hero .swiper .hero-content .title {
+        font-size: 18px !important;
+    }
+
+    .main-landing .hero .swiper .hero-content .title-eng {
+        font-size: 12px !important;
+    }
+
+    .btn-lg {
+        --bs-btn-padding-y: 10px !important;
+        --bs-btn-padding-x: 12px !important;
+        --bs-btn-font-size: 12px !important;
+    }
+
+    .fs-5 {
+        font-size: 12px !important;
+    }
+
+    .main-landing .hero .swiper .hero-content .logo-black .image {
+        width: 220px;
+    }
+
+    .main-landing .hero .swiper .hero-content .title {
+        font-size: 20px;
+    }
+
+    .main-landing .hero .swiper .hero-content .title-eng {
+        font-size: 15px;
+    }
+
+    .main-landing .hero .swiper .hero-content .detail {
+        font-size: 12px;
+    }
+
+    .main-landing .hero .swiper .hero-content {
+        margin: 65% 0px;
+    }
+
+    .main-landing .course-section .row .col-lg-8 .card {
+        width: 500px;
+    }
+
+    /* ------------ section-event -------------------*/
+    .section-event .row .col-xl-8 .row .col-xl-6 .services-tem {
+        width: 100%;
+        height: 400px;
+        overflow: hidden;
+
+    }
+
+    .section-event .row .col-xl-8 .row .col-xl-6 .services-tem .image {
+        width: 100%;
+    }
+    /* -------------------- opportunities---------------------- */
+    .job-oppontunit .section-job-op .row .col-xl-3 .card .card-image .image {
+        margin-left: 90px;
+    }
+    
+    /* ------------ student project--------------- */
+    .main-job-detail .hero .hero-contant p {
+        font-size: 14px;
+
+    }
+
+    .main-job-detail .section-stu-pro .row .card .image {
+        width: 60px;
+    }
+
+    /* ------------ job-detail--------------- */
+    
+    .main-job-detail .section-detail .row .col-xl-9 .card .row .col-md-4 .image {
+       margin-left: 40px;
+    }
+    .main-job-detail .section-detail .row .col-xl-3 .card {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        
+    }
+    .main-job-detail .section-detail .form-control-lg{
+        font-size: 16px !important;
+    }
+    /* ------------End of  job-detail--------------- */
 }
